@@ -1,0 +1,3 @@
+Design a KINETIC SCLUPTURE which should show kinetic transformation. It should be able to promote mechanical transparency. It should achieve smooth movement 
+and also make natural forces visible. Model should not exceed 3.375 cubic feet. It should be light weight and should be portable. It should work for minimum of 2 hrs. 
+It makes conceptual commentary, blends aesthetics with engineering to make spaces look more attractive and engage viewers.
