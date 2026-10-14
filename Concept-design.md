@@ -1,5 +1,0 @@
-![alt](https://1drv.ms/b/c/e26d520a2dbff607/IQCK2_9lGmvdRYp-6V6klRafAZ61uqARQc3rSxsAI67PDZ0?e=cXqdad)
-![alt](https://1drv.ms/b/c/e26d520a2dbff607/IQC5Qvc0-v7tTLYn7N1bafvRAZvWyH6ks_L-o3s4t2QF-b8?e=NR5sFz)
-![alt](https://1drv.ms/b/c/e26d520a2dbff607/IQBMwwyjz6DHTptpP_BOL3xWAe1Hr4bUFnFcbvY854m9bGs?e=o1U4sz)
-![alt](https://1drv.ms/b/c/e26d520a2dbff607/IQBn5iK6V4i9Ra2oiEroT601AdB4ygYWMlHOWxz1YVC-m3Q?e=edL4Da)
-![alt](https://1drv.ms/b/c/e26d520a2dbff607/IQB0CcW3RMhxR7CzyW5Y7o0hAWrFK84uv7E9JfI1jrA5SjE?e=2c3yuo)
