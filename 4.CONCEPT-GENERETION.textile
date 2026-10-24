@@ -354,10 +354,10 @@
 
                     <tr>
                         <td>6</td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
+                        <td>Power Supply</td>
+                        <td>Battery</td>
+                        <td>Adaptor</td>
+                        <td>Regulated DC Supply</td>
                         <td></td>
                     </tr>
                 </tbody>
