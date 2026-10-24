@@ -1,9 +1,10 @@
 | SL.NO | Electronics | Mechanical | Mechanical/Working principle identified | Links |
-| 1 | ESP32 DevKit V1+HC-SR04P ultrsonic sensor | Wooden frame with sensor mount on the front | The sensor sends a 40 kHz burst after a 10 µs trigger and times the echo. The ESP32 turns that time into distance and starts the sculpture when a person comes within the set range. The ESP32 also has built-in Wi-Fi and Bluetooth. | "esp32 dev kit" |
-| 2 | 12v DC geared motor + motor driver(e.g. L298N) | Spur gear train | The ESP32 sends a PWM signal to the driver, which powers the motor. The gearbox reduces speed and multiplies torque. The gear train slows the shaft further so the wave is smooth. | https://www.firgelliauto.com/blogs/news/ultimate-guide-to-dc-gear-motors
-https://mechtex.com/blog/impacts-of-gear-reduction-on-speed-and-torque-of-dc-gear-motors
-https://probots.co.in/johnson-geared-motor-dc-12v-100rpm-for-robotics.html |
-| 3 |none(driver by the motor above) | Camshaft with phase-shifted cams + slats(followers) | The servo's angle follows the width of the PWM pulse. The ESP32 changes the pulse width to swing the figures to set angles. | https://skill-lync.com/blogs/cam-and-follower-types-working-principle-applications-advantages |
-| 4 | SG90 srevo motor | Srevo horn | The servo's angle follows the width of the PWM pulse. The ESP32 changes the pulse width to swing the figures to set angles. | https://smarthon-docs-en.readthedocs.io/en/latest/Sensors_and_actuators/Servo.html
-https://thinkrobotics.com/products/sg90-9g-micro-servo-motor |
+| 1 | ESP32 DevKit V1+HC-SR04P and ultrsonic sensor | Wooden frame with sensor mount on the front | The sensor sends a 40 kHz burst after a 10 µs trigger and times the echo. The ESP32 turns that time into distance and starts the sculpture when a person comes within the set range. The ESP32 also has built-in Wi-Fi and Bluetooth. | "esp32 dev kit":https://tinkered.ai/components/esp32-devkit-v1
+"ultrasoinc sensor":https://probots.co.in/hc-sr04p-3-5v-ultrasonic-distance-sensor-2-400cm-range-for-arduino.html |
+| 2 | 12v DC geared motor + motor driver(e.g. L298N) | Spur gear train | The ESP32 sends a PWM signal to the driver, which powers the motor. The gearbox reduces speed and multiplies torque. The gear train slows the shaft further so the wave is smooth. | "DC gear motor guide":https://www.radiolocman.com/datasheet/pdf.html?di=168043 
+"Gear reduction":https://mechtex.com/blog/impacts-of-gear-reduction-on-speed-and-torque-of-dc-gear-motors
+"Motor":https://probots.co.in/johnson-geared-motor-dc-12v-100rpm-for-robotics.html|
+| 3 |none(driver by the motor above) | Camshaft with phase-shifted cams + slats(followers) | The servo's angle follows the width of the PWM pulse. The ESP32 changes the pulse width to swing the figures to set angles. | "Cam and follower":https://skill-lync.com/blogs/cam-and-follower-types-working-principle-applications-advantages |
+| 4 | SG90 srevo motor | Srevo horn | The servo's angle follows the width of the PWM pulse. The ESP32 changes the pulse width to swing the figures to set angles. | "SG90 servo principle":https://smarthon-docs-en.readthedocs.io/en/latest/Sensors_and_actuators/Servo.html
+"SG90":https://thinkrobotics.com/products/sg90-9g-micro-servo-motor |
 | 5 | LED strip(e.g. WS2812B)+power supply | Wooden frame + acrylic cover sheet |  The ESP32 sets LED brightness in step with the wave. The acrylic sheet protects the mechanism and still lets people see it | no verified link (sreach "WA2812B LED strip) |
