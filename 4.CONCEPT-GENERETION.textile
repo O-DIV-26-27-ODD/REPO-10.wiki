@@ -324,3 +324,48 @@
                         <td>Linkage Mechanism</td>
                         <td>Crank-slider Mechanism</td>
                     </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Indicator</td>
+                        <td>LED Indicator</td>
+                        <td>LCD Indicator</td>
+                        <td>Buzzer</td>
+                        <td>RBG LED</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Detect Object Presnce</td>
+                        <td>IR Sensor</td>
+                        <td>Ultrasonic Sensor</td>
+                        <td>PIR Sensor</td>
+                        <td>Push button</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Generate Illumination</td>
+                        <td>LED Strip</td>
+                        <td>Singal LED</td>
+                        <td>RCB LED</td>
+                        <td>Small LED Module</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+        </footer>
+
+    </div>
+</body>
