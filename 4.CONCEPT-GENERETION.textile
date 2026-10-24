@@ -186,3 +186,141 @@
     </div>
 </body>
 </html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 30px 15px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            background: #f5d900;
+            color: #222;
+            padding: 18px;
+            margin: 0;
+            border-radius: 6px 6px 0 0;
+        }
+
+        h2 {
+            text-align: center;
+            background: #f2dede;
+            padding: 12px;
+            margin: 0;
+            font-size: 21px;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fffdf5;
+        }
+
+        th, td {
+            border: 1px solid #c8c8c8;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        thead th {
+            background: #f2dede;
+            text-align: center;
+        }
+
+        th:first-child,
+        td:first-child {
+            width: 80px;
+            text-align: center;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f7f3e8;
+        }
+
+        tbody tr:hover {
+            background: #fff0b3;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 18px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 10px;
+            }
+
+            th, td {
+                padding: 8px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>4.2Morphological Chart</h1>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr> 
+                        <th>Serial NO</th>
+                        <th>Subfunctions</th>
+                        <th>Mean1</th>
+                        <th>Mean2</th>
+                        <th>Mean3</th>
+                        <th>Mean4</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Generate motion</td>
+                        <td>DC Motor</td>
+                        <td>Servo Motor</td>
+                        <td>Stepper Motor</td>
+                        <td>Hand Crank</td>
+                    </tr>
+                 
+                    <tr> 
+                        <td>2</td>
+                        <td>Transmit Motion</td>
+                        <td>Gear Mechanism</td>
+                        <td>Blet and Pully</td>
+                        <td>Linkage Mechanism</td>
+                        <td>Crank-slider Mechanism</td>
+                    </tr>
