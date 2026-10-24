@@ -1,0 +1,10 @@
+| SL.NO | Electronics | Mechanical | Mechanical/Working principle identified | Links |
+| 1 | ESP32 DevKit V1+HC-SR04P ultrsonic sensor | Wooden frame with sensor mount on the front | The sensor sends a 40 kHz burst after a 10 µs trigger and times the echo. The ESP32 turns that time into distance and starts the sculpture when a person comes within the set range. The ESP32 also has built-in Wi-Fi and Bluetooth. | https://tinkered.ai/components/esp32-devkit-v1
+https://mischianti.org/doit-esp32-dev-kit-v1-high-resolution-pinout-and-specs/?amp=1
+https://www.radiolocman.com/datasheet/pdf.html?di=168043
+https://probots.co.in/hc-sr04p-3-5v-ultrasonic-distance-sensor-2-400cm-range-for-arduino.html |
+| 2 | 12v DC geared motor + motor driver(e.g. L298N) | Spur gear train | The ESP32 sends a PWM signal to the driver, which powers the motor. The gearbox reduces speed and multiplies torque. The gear train slows the shaft further so the wave is smooth. | https://www.firgelliauto.com/blogs/news/ultimate-guide-to-dc-gear-motors
+https://mechtex.com/blog/impacts-of-gear-reduction-on-speed-and-torque-of-dc-gear-motors
+https://probots.co.in/johnson-geared-motor-dc-12v-100rpm-for-robotics.html |
+| 3 |none(driver by the motor above) | Camshaft with phase-shifted cams + slats(followers) | The servo's angle follows the width of the PWM pulse. The ESP32 changes the pulse width to swing the figures to set angles. | https://skill-lync.com/blogs/cam-and-follower-types-working-principle-applications-advantages |
+| 4 | SG90 srevo motor | Srevo horn |
