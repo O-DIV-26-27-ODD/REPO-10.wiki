@@ -1,5 +1,5 @@
 | SL.NO | Electronics | Mechanical | Mechanical/Working principle identified | Links |
-| 1 | ESP32 DevKit V1+HC-SR04P ultrsonic sensor | Wooden frame with sensor mount on the front | The sensor sends a 40 kHz burst after a 10 µs trigger and times the echo. The ESP32 turns that time into distance and starts the sculpture when a person comes within the set range. The ESP32 also has built-in Wi-Fi and Bluetooth. | https://tinkered.ai/components/esp32-devkit-v1
+| 1 | ESP32 DevKit V1+HC-SR04P ultrsonic sensor | Wooden frame with sensor mount on the front | The sensor sends a 40 kHz burst after a 10 µs trigger and times the echo. The ESP32 turns that time into distance and starts the sculpture when a person comes within the set range. The ESP32 also has built-in Wi-Fi and Bluetooth. | "esp32 dev kit":https://tinkered.ai/components/esp32-devkit-v1
 https://mischianti.org/doit-esp32-dev-kit-v1-high-resolution-pinout-and-specs/?amp=1
 https://www.radiolocman.com/datasheet/pdf.html?di=168043
 https://probots.co.in/hc-sr04p-3-5v-ultrasonic-distance-sensor-2-400cm-range-for-arduino.html |
