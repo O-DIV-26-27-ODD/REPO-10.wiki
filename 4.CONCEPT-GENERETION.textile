@@ -345,7 +345,7 @@
 
                     <tr>
                         <td>5</td>
-                        <td>Generate Illumination</td>
+                        <td>Generate Illusion</td>
                         <td>LED Strip</td>
                         <td>Singal LED</td>
                         <td>RCB LED</td>
@@ -489,9 +489,82 @@
                     <tr> 
                         <th>Serial NO</th>
                         <th>Subfunctions</th>
-                        <th>Mean1</th>
-                        <th>Mean2</th>
-                        <th>Mean3</th>
-                        <th>Mean4</th>
+                        <th>Concept 1</th>
+                        <th>Concept 2</th>
+                        <th>Concept 3</th>
+                        <th>Concept 4</th>
+                        <th>Concept 5</th>
                     </tr>
                 </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Generate Motion</td>
+                        <td>DC Motor</td>
+                        <td>Servo Motor</td>
+                        <td>Stepper Motor</td>
+                        <td>Servo Motor</td>
+                        <td>DC Motor</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Transmit Motion</td>
+                        <td>Belt and Pulley</td>
+                        <td>Gear Train</td>
+                        <td>Belt and Pulley</td>
+                        <td>Cam Shaft</td>
+                        <td>Linkage Mechanism</td>
+                    </tr>
+
+                     <tr>
+                        <td>3</td>
+                        <td>Indicator</td>
+                        <td>LED Indicator</td>
+                        <td>Buzzer</td>
+                        <td>LED Indicator</td>
+                        <td>RGB LED</td>
+                        <td>LED Indicator</td>
+                    </tr>
+
+                     <tr>
+                        <td>4</td>
+                        <td>Detect Object Presence</td>
+                        <td>Push Button</td>
+                        <td>Ultrasonic Sensor</td>
+                        <td>PIR Sensor</td>
+                        <td>Ultrasonic Sensor</td>
+                        <td>Push Button</td>
+                    </tr>
+
+                     <tr>
+                        <td>5</td>
+                        <td>Generate illusion</td>
+                        <td>Single LED</td>
+                        <td>LED Strip</td>
+                        <td>LED Strip</td>
+                        <td>RGB LED</td>
+                        <td>RGB LED</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>Power Supply</td>
+                        <td>Battery</td>
+                        <td>Regulated DC supply</td>
+                        <td>Battery</td>
+                        <td>Adaptor</td>
+                        <td>Regulated DC supply</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+        </footer>
+
+    </div>
+</body>
+
+
