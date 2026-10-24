@@ -7,4 +7,6 @@ https://probots.co.in/hc-sr04p-3-5v-ultrasonic-distance-sensor-2-400cm-range-for
 https://mechtex.com/blog/impacts-of-gear-reduction-on-speed-and-torque-of-dc-gear-motors
 https://probots.co.in/johnson-geared-motor-dc-12v-100rpm-for-robotics.html |
 | 3 |none(driver by the motor above) | Camshaft with phase-shifted cams + slats(followers) | The servo's angle follows the width of the PWM pulse. The ESP32 changes the pulse width to swing the figures to set angles. | https://skill-lync.com/blogs/cam-and-follower-types-working-principle-applications-advantages |
-| 4 | SG90 srevo motor | Srevo horn |
+| 4 | SG90 srevo motor | Srevo horn | The servo's angle follows the width of the PWM pulse. The ESP32 changes the pulse width to swing the figures to set angles. | https://smarthon-docs-en.readthedocs.io/en/latest/Sensors_and_actuators/Servo.html
+https://thinkrobotics.com/products/sg90-9g-micro-servo-motor |
+| 5 | LED strip(e.g. WS2812B)+power supply | Wooden frame + acrylic cover sheet |  The ESP32 sets LED brightness in step with the wave. The acrylic sheet protects the mechanism and still lets people see it | no verified link (sreach "WA2812B LED strip) |
