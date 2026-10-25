@@ -105,8 +105,109 @@
 <body>
    <div class="cantainer>
        <h1>Pugh Chart</h1>
+       <h2>Concept Evaluation</h2>
 
        <div class="table-wrapper">
            <table>
               <thead>
-                  
+                  <tr>
+                      <th>Design Objective</th>
+                      <th>Weights</th>
+                      <th>Design 1</th>
+                      <th>Design 2</th>
+                      <th>Design 3</th>
+                      <th>Design 4</th>
+                      <th>Design 5</th>
+                  </tr>
+              </thead>
+
+              <tbody>
+                  <tr>
+                      <td>safety</td>
+                      <td>9</td>
+                      <td>++</td>
+                      <td>-</td>
+                      <td>Datum</td>
+                      <td>0</td>
+                      <td>+</td>
+                  </tr>
+              
+                   <tr>
+                      <td>Ease of use</td>
+                      <td>6</td>
+                      <td>-</td>
+                      <td>-</td>
+                      <td>Datum</td>
+                      <td>0</td>
+                      <td>+</td>
+                  </tr>
+            
+                   <tr>
+                      <td>Protability</td>
+                      <td>5</td>
+                      <td>0</td>
+                      <td>0</td>
+                      <td>Datum</td>
+                      <td>0</td>
+                      <td>-</td>
+                  </tr>
+ 
+                  <tr>
+                      <td>Use of starndard parts</td>
+                      <td>7</td>
+                      <td>+</td>
+                      <td>0</td>
+                      <td>Datum</td>
+                      <td>+</td>
+                      <td>-</td>
+                  </tr>
+
+                  <tr>
+                      <td>Asthetics</td>
+                      <td>8</td>
+                      <td>-</td>
+                      <td>+</td>
+                      <td>Datum</td>
+                      <td>+</td>
+                      <td>+</td>
+                  </tr>
+
+                   <tr>
+                      <td>Score(+)</td>
+                      <td></td>
+                      <td>25</td>
+                      <td>8</td>
+                      <td>0</td>
+                      <td>15</td>
+                      <td>23</td>
+                  </tr>
+
+                   <tr>
+                      <td>Score(-)</td>
+                      <td></td>
+                      <td>-22</td>
+                      <td>-15</td>
+                      <td>0</td>
+                      <td>0</td>
+                      <td>-12</td>
+                  </tr>
+
+                   <tr>
+                      <td>Total</td>
+                      <td></td>
+                      <td>3</td>
+                      <td>-7</td>
+                      <td>0</td>
+                      <td>15</td>
+                      <td>11</td>
+                  </tr>
+              </tbody>
+           </table>
+      </div>
+
+      <footer>
+      </footer>
+
+    </div>
+</body>
+</html>
