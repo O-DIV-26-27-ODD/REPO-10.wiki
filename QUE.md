@@ -1,2 +1,0 @@
-| QUESTION | ANSWER |
-| HI | HELLO |
