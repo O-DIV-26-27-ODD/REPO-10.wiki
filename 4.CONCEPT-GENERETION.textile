@@ -521,7 +521,7 @@
                      <tr>
                         <td>3</td>
                         <td>Indicator</td>
-                        <td>LED Indicator</td>
+                        <td>LCD Indicator</td>
                         <td>Buzzer</td>
                         <td>LED Indicator</td>
                         <td>RGB LED</td>
