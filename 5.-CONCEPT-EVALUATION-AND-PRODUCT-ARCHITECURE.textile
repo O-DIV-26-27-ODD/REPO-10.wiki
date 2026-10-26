@@ -1,6 +1,6 @@
 <body>
    <div class="cantainer">
-       <h1>Pugh Chart</h1>
+       <h1>5.1 Pugh Chart</h1>
    </div>
 </body>
 | Design Objective | Weights | Design1 | Design2 | Design3 | Design4 | Design5 |
@@ -14,7 +14,7 @@
 | Total | | 3 | -7 | 0 | 15 | 11 |
 <body>
    <div class="cantainer">
-       <h1>Justification for the scores given</h1>
+       <h1>5.2 Justification for the scores given</h1>
    </div>
 </body>
 | Design No. | Objective | Score Allocated | Justification for the score |
@@ -43,4 +43,15 @@
 | 5 | Protability | -5 | The motor and linkage mechanism |
 | 5 | Use of standard parts | -7 | The linkage mechanism main repuired custom made parts |
 | 5 | Aesthetics | 8 | The moving slats and RGB LED improve the appearence |
+<body>
+   <div class="cantainer">
+       <h1>5.3 Product Architecture</h1>
+       <h2>Subsystem List</h2>
+   </div>
+</body>
+| Sl.No | Subsystem List |
+| 1 | Movement |
+| 2 | Sensing |
+| 3 | Illumination |
+
  
