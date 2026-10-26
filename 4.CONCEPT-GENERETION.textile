@@ -501,10 +501,10 @@
                     <tr>
                         <td>1</td>
                         <td>Generate Motion</td>
-                        <td>DC Motor</td>
+                        <td>Servo Motor</td>
                         <td>Servo Motor</td>
                         <td>Stepper Motor</td>
-                        <td>Servo Motor</td>
+                        <td>DC Motor</td>
                         <td>DC Motor</td>
                     </tr>
 
