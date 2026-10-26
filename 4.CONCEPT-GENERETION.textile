@@ -348,7 +348,7 @@
                         <td>Generate Illusion</td>
                         <td>LED Strip</td>
                         <td>Singal LED</td>
-                        <td>RCB LED</td>
+                        <td>RGB LED</td>
                         <td>Small LED Module</td>
                     </tr>
 
@@ -520,10 +520,10 @@
 
                      <tr>
                         <td>3</td>
-                        <td>Indicator</td>
-                        <td>LCD Indicator</td>
-                        <td>Buzzer</td>
+                        <td>Indication</td>
                         <td>LED Indicator</td>
+                        <td>Buzzer</td>
+                        <td>LCD Indicator</td>
                         <td>RGB LED</td>
                         <td>LED Indicator</td>
                     </tr>
