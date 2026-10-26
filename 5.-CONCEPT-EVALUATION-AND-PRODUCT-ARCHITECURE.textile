@@ -53,5 +53,14 @@
 | 1 | Movement |
 | 2 | Sensing |
 | 3 | Illumination |
+<body>
+   <div class="cantainer">
+       <h2>Function Clustering</h2>
+   </div>
+</body>
+<img width="860" height="430" alt="Screenshot 2026-10-26 231709" src="https://github.com/user-attachments/assets/55ff7b30-fd21-42f7-a075-4d91a27471fc" />
+
+
+
 
  
