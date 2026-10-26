@@ -1,3 +1,8 @@
+<body>
+   <div class="cantainer">
+       <h1>Pugh Chart</h1>
+   </div>
+</body>
 | Design Objective | Weights | Design1 | Design2 | Design3 | Design4 | Design5 |
 | safety | 9   | ++  | - | Datum | 0 | + |
 | Easy of use | 6 | - | - | Datum | 0 | + |
@@ -7,3 +12,35 @@
 | Score(+) | | 25 | 8 | 0 | 15 | 23 |
 | Score(-) | | -22 | -15 | 0 | 0 | -12 |
 | Total | | 3 | -7 | 0 | 15 | 11 |
+<body>
+   <div class="cantainer">
+       <h1>Justification for the scores given</h1>
+   </div>
+</body>
+| Design No. | Objective | Score Allocated | Justification for the score |
+| 1 | Safety | 18 | The wooden frame supports the moving parts,but the belt and pulley are exposed |
+| 1 | Ease of use | -6 | the motor and controller requier proper operation |
+| 1 | Protability | 0 | the design is considered equal to the reference design |
+| 1 | Use of standard parts | 7 | The DC geared motor,belt,pully and push buttons are standard components |
+| 1 | Aesthetics | 16 | The exposed motor and belt may reduse the over all appearence |
+| 2 | Safety | -9 | Exposed gear and moving slats may cause injury |
+| 2 | Ease of use | -6 | Multiple electronic components required proper setup |
+| 2 | Protability | 0 | the design is considered equal to the reference design |
+| 2 | Use of standard parts | 0 | It uses commonly available motors,sensors and gear |
+| 2 | Aesthetics | 8 | LED lighting and the acrylic sheet improve the appearence |
+| 3 | Safety | Datum | Reference design for comparision |
+| 3 | Ease of use | Datum | Reference design for comparision |
+| 3 | Protability | Datum | Reference design for comparision |
+| 3 | Use of standard | Datum | Reference design for comparision |
+| 3 | Aestheics | Datum | Reference design for comparision |
+| 4 | Safety | 0 | The wooden frame supports the structure,but the gear are exposed |
+| 4 | Ease of use | 0 | The servo motor and ultrasonic sensor support automatic operetion  |
+| 4 | Protability | 0 | the design is considered equal to the reference design |
+| 4 | Use of standard parts | 7 | the design uses commanly avaliable motor,gear and sensor |
+| 4 | Aesthetics | 8 | The arcylic sheets and RGB LED improve the visual appearence |
+| 5 | Safety | 9 | The MDF base supports the structure and the push button allows easy stopping |
+| 5 | Ease of use | 6 | The push button proviod simple start and stop control |
+| 5 | Protability | -5 | The motor and linkage mechanism |
+| 5 | Use of standard parts | -7 | The linkage mechanism main repuired custom made parts |
+| 5 | Aesthetics | 8 | The moving slats and RGB LED improve the appearence |
+ 
