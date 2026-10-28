@@ -65,20 +65,20 @@
    </div>
 </body>
 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Interaction Details |
-| Spatial |  |  | Sensors and LED strip is on the frame beside the moving slats |
-| Data |  |  | Sensors distance starts the motor and motor speed sets LED timing |
-| Material |  |  | No material exchange |
+| Spatial | ✔️ | ✔️ | Sensors and LED strip is on the frame beside the moving slats |
+| Data | ✔️ | ✔️ | Sensors distance starts the motor and motor speed sets LED timing |
+| Material | - | - | No material exchange |
 
 
 | Subsystem 2 | Subsystem 1 | Subsystem 3 | Interaction Details |
-| Spatial |  |  | Sensors sits on the front panel facing vewiers next to LED strip |
-| Data |  |  | Distance reading triggers the motor and LEDs |
-| Material |  |  |  |
+| Spatial | ✔️ | ✔️ | Sensors sits on the front panel facing vewiers next to LED strip |
+| Data | ✔️ | ✔️ | Distance reading triggers the motor and LEDs |
+| Material | - | - | No material exchange |
 
 
 | Subsystem 3 | Subsystem 1 | Subsystem 2 | Interaction Details |
-| Spatial |  |  | LED strips run along the slats and sit beside the sensor |
-| Data |  |  | LED brigthness follows the wave,the sensor signal switches LEDs on or off |
-
+| Spatial | ✔️ | ✔️ | LED strips run along the slats and sit beside the sensor |
+| Data | ✔️ | ✔️ | LED brigthness follows the wave,the sensor signal switches LEDs on or off |
+| Material | - | - | No material exchange |
 
  
