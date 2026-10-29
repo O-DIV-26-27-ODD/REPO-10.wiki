@@ -574,29 +574,29 @@
 
 <body>
    <div class="cantainer">
-       <h2>oncept 2</h2>
+       <h2>Concept 2</h2>
    </div>
 </body>
 
 <body>
    <div class="cantainer">
-       <h2>oncept 3</h2>
+       <h2>Concept 3</h2>
    </div>
 </body>
 
 <body>
    <div class="cantainer">
-       <h2>oncept 4</h2>
+       <h2>Concept 4</h2>
    </div>
 </body>
 
 <body>
    <div class="cantainer">
-       <h2>concept 5</h2>
+       <h2>Concept 5</h2>
    </div>
 </body>
 
-MECHANISM 1:
+#MECHANISM 1:
 <img width="1600" height="1130" alt="WhatsApp Image 2026-10-29 at 9 16 52 AM" src="https://github.com/user-attachments/assets/800d88ec-6106-432f-aad8-847c09ce14d0" />
 MECHANISM 2:
 <img width="1600" height="1113" alt="WhatsApp Image 2026-10-29 at 9 16 53 AM" src="https://github.com/user-attachments/assets/cfd3f381-24b3-4aae-861e-31d05a6b3275" />
