@@ -63,6 +63,7 @@
        <h2>Interaction Details</h2>
    </div>
 </body>
+
 | Subsystem 1 | Subsystem 2 | Subsystem 3 | Interaction Details |
 | Spatial | ✔️ | ✔️ | Sensors and LED strip is on the frame beside the moving slats |
 | Data | ✔️ | ✔️ | Sensors distance starts the motor and motor speed sets LED timing |
