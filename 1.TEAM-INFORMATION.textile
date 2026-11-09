@@ -1,6 +1,6 @@
 | NAME | SRN | ROLL NO | EMAIL ID | CONTACT INFORMATION |
-| Kartik Kiran Vaghe |01FE26BEC006 | 1502 | 01fe26bec006@kletech.ac.in | 8867556112 |
-| Nagaveerendrababu Fathepur| 01FE26BEC007 | 1503 | 01fe26bec007@kletech.ac.in | 9632743737 |
-|Ujwal Amrut Dalabanjan | 01FE26BEC025 | 1519 | 01fe26bec025@kletech.ac.in | 9148791107 |
+| Nagaveerendrababu Fathepur |01FE26BEC007 | 1503 | 01fe26bec007@kletech.ac.in | 9632743737 |
+| Kartik Kiran Vaghe | 01FE26BEC006 | 1502 | 01fe26bec006@kletech.ac.in | 8867556112 |
+| Ujwal Amrut Dalabanjan | 01FE26BEC025 | 1519 | 01fe26bec025@kletech.ac.in | 9148791107 |
 | Abhishek Patil | 01FE26BEC028 | 1522 | 01fe26bec028@kletech.ac.in | 7624903985 |
 | Aditya Sandeep Junjarwad | 01FE26BEC004 | 1559 | 01fe26bec004@kletech.ac.in | 9480967317 |
